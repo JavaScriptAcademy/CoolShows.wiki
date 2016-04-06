@@ -21,6 +21,20 @@
 * User could click Ticket Buying and go to the Ticket page
 * User could see the real-time ticket info, like how many tickets left, etc
 
+**Working Environment**
+
+* VMBox + Vagrant + Ubantu
+
+**Tasks**
+
+* Configure the Meteor on Linux
+* Got the share folder both on Windows and Linux OS
+* Learn the related Linux Commands like Multiple Jobs, running on background & frontground.
+
+
+
+
+
 
 
 
